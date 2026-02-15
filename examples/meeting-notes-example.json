@@ -1,0 +1,8 @@
+{
+  "meeting_title": "Weekly Team Sync",
+  "date": "2025-01-15",
+  "time": "14:00",
+  "source": "gather",
+  "attendees": ["Alice", "Bob", "Charlie"],
+  "content": "## Summary\n\nThe team reviewed Q1 targets and discussed current blockers.\n\n## Notes\n\n### API Integration\n- Alice presented the API integration progress\n- Bob raised concerns about staging environment stability\n\n### Deployment\n- Charlie will follow up on pipeline improvements\n\n## Next Steps\n\n- Alice to finalize API integration by end of week\n- Bob to investigate staging issues\n- Next review scheduled for Friday"
+}

@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Database
+db/*.sqlite
+db/*.sqlite-shm
+db/*.sqlite-wal
+db/backups/
+
+# Uploaded documents
+documents/
+
+# Environment
+.env
+
+# Server runtime
+.server.log
+.server.pid
+
+# Log files
+logs/
+
+# Claude Code
+.claude/
+
+# SSL certificates
+*.pem
+
+# Public repo script
+push-public.sh
+
+# OS files
+.DS_Store

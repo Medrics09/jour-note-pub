@@ -1,0 +1,18 @@
+{
+  "name": "jour-note",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "./test/run.sh"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.6.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.0",
+    "googleapis": "^171.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-emoji": "^2.2.0"
+  }
+}

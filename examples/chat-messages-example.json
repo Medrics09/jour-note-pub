@@ -1,0 +1,11 @@
+{
+  "messages": [
+    {
+      "date": "2026-02-08",
+      "time": "14:30",
+      "from": "John Doe",
+      "channel": "#project-alpha",
+      "content": "The deployment went smoothly"
+    }
+  ]
+}

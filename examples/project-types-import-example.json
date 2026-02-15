@@ -1,0 +1,8 @@
+{
+  "items": [
+    {
+      "name": "Sprint Review",
+      "prompt_template": "Summarize the notes for project {{project_name}} into a sprint review.\n\nFormat the output as:\n## Sprint Review — {{project_name}}\n\n### Key Accomplishments\n- ...\n\n### Blockers\n- ...\n\n### Next Steps\n- ...\n\nNotes:\n{{notes}}"
+    }
+  ]
+}
